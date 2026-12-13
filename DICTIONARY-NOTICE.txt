@@ -1,0 +1,1 @@
+KANJIDIC2 reading data: Copyright James William Breen and Electronic Dictionary Research and Development Group (EDRDG). Derived reading-only JSON; CC BY-SA 4.0 / EDRDG dictionary licence: https://www.edrdg.org/edrdg/licence.html ; https://creativecommons.org/licenses/by-sa/4.0/ ; source https://ftp.edrdg.org/pub/Nihongo/kanjidic2.xml.gz
